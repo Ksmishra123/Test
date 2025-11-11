@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pos-system"
+version = "0.1.0"
+description = "Multi-location POS system backed by Google Sheets"
+requires-python = ">=3.10"
+dependencies = [
+    "gspread>=5.7",
+    "google-auth>=2.14",
+    "squareup>=36.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
